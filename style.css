@@ -29,6 +29,18 @@
 .result-eyebrow{color:var(--wine);font-size:14px;font-weight:500;letter-spacing:.02em;margin-bottom:16px}.qwen-highlight{color:var(--wine)}.score-results{display:grid;grid-template-columns:1fr 1fr;gap:90px;max-width:900px;margin:0 auto 35px}.score-results article{padding-top:12px}.score-results h3{font-size:22px;font-weight:500;margin-bottom:30px}.score-labels{display:flex;justify-content:space-between;font-size:12px;color:#888}.score-arrow{display:flex;align-items:center;justify-content:space-between;gap:24px;line-height:1.4;margin:8px 0 12px;font-size:54px;letter-spacing:-.04em}.score-arrow>span:first-child{color:#aaa}.score-arrow>span:nth-child(2){font-size:30px;color:#c0c0c0}.score-arrow strong{font-weight:600;color:var(--wine)}.score-results article>p{font-size:13px;color:var(--wine)}
 @media(max-width:620px){.score-results{grid-template-columns:1fr;gap:40px;max-width:350px}.score-results h3{font-size:20px;margin-bottom:22px}.score-arrow{font-size:50px}.result-eyebrow{font-size:12px}.phase-buttons button{font-size:10px;padding:6px 4px}}
 
+.headline-result{max-width:900px;margin:0 auto 60px;text-align:center}
+.headline-result a,.headline-result img{display:block;width:100%}
+.headline-result a span{display:none}
+.headline-result figcaption{max-width:760px;margin:18px auto 0;font-size:15px;line-height:1.7;color:#555;text-wrap:pretty}
+.headline-result strong{color:var(--ink);font-weight:600}
+.headline-result strong:last-child{color:var(--wine);white-space:nowrap}
+@media(max-width:620px){
+  .headline-result{margin-bottom:44px}
+  .headline-result a span{display:block;margin-top:6px;font-size:13px}
+  .headline-result figcaption{margin-top:12px;text-align:left;font-size:14px}
+}
+
 /* Paper abstract and resource icons. */
 .button-icon{width:16px;height:16px;flex-shrink:0}.primary .button-icon{filter:invert(1)}.unavailable .button-icon{opacity:.48}.actions{margin-bottom:40px}.paper-abstract{max-width:850px;margin:0 auto 64px}.paper-abstract h2{font-size:25px;text-align:center;margin-bottom:22px}.paper-abstract p{font-size:15px;line-height:1.85;color:#666}
 @media(max-width:620px){.button-icon{width:14px;height:14px}.actions{gap:7px}.actions .button{padding:8px 11px;gap:6px}.paper-abstract{margin-bottom:48px}.paper-abstract h2{font-size:23px;margin-bottom:18px}.paper-abstract p{font-size:14px;line-height:1.85}}
